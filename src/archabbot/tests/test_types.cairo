@@ -99,4 +99,3 @@ fn test_topup_conditions_packing_max_slippage() {
 fn test_topup_conditions_packing_typical() {
     assert_topup_conditions_roundtrip((100 * WAD_ONE), (5 * RAY_PERCENT).into());
 }
-

@@ -58,4 +58,3 @@ impl EkuboPoolParamsPacking of StorePacking<EkuboPoolParams, PackedEkuboPoolPara
         }
     }
 }
-

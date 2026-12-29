@@ -859,4 +859,3 @@ fn test_cash_topup_exceeds_max_forge_fee_pct_fail() {
     cheat_caller_address(archabbot.contract_address, user, CheatSpan::TargetCalls(1));
     archabbot.execute_rite(trove_id);
 }
-

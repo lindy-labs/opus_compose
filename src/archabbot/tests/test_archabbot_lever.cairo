@@ -81,7 +81,11 @@ fn lever_open_trove_and_lever_up(
 
 // Deploy a malicious lever mock that targets the archabbot's on_flash_loan
 fn deploy_malicious_lever(archabbot_address: ContractAddress) -> IMaliciousLeverDispatcher {
-    let malicious_lever_class = declare("malicious_lever").unwrap_syscall().contract_class();
+    let malicious_lever_class = declare(
+        "opus_compose::archabbot::tests::mocks::malicious_lever::malicious_lever",
+    )
+        .unwrap_syscall()
+        .contract_class();
 
     let calldata: Array<felt252> = array![
         mainnet::SHRINE.into(), mainnet::FLASH_MINT.into(), archabbot_address.into(),

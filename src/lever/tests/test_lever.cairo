@@ -59,7 +59,11 @@ fn deploy_lever() -> ILeverDispatcher {
 }
 
 fn deploy_malicious_lever(lever: ContractAddress) -> IMaliciousLeverDispatcher {
-    let malicious_lever_class = declare("malicious_lever").unwrap_syscall().contract_class();
+    let malicious_lever_class = declare(
+        "opus_compose::lever::tests::malicious_lever::malicious_lever",
+    )
+        .unwrap_syscall()
+        .contract_class();
 
     let calldata: Array<felt252> = array![
         mainnet::SHRINE.into(), mainnet::FLASH_MINT.into(), lever.into(),
