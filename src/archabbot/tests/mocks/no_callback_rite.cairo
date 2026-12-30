@@ -80,4 +80,3 @@ pub mod no_callback_rite {
         "NO_CALLBACK_RITE"
     }
 }
-

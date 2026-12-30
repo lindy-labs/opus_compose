@@ -14,4 +14,3 @@ pub trait ICelebrant<TContractState> {
     fn end_rite(ref self: TContractState, trove_id: u64);
     fn on_rite_actions(ref self: TContractState, trove_id: u64, actions: Span<Action>);
 }
-

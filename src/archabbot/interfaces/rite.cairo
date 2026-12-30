@@ -20,4 +20,3 @@ pub trait IRite<TContractState> {
     // Does not do anything for one-off rites.
     fn end(ref self: TContractState, trove_id: u64);
 }
-
